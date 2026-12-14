@@ -5,10 +5,14 @@
 This is a Carbon Footprint measurement tool.
 An interactive web app that uses machine learning to estimate a person's monthly carbon footprint from everyday habits, then ranks the lifestyle changes that would reduce it the most.
 
-**Live demo:** _add your Render link here_
+**Live demo:** https://carbonfootprint-hqk4.onrender.com/
 
-![App screenshot](screenshots/app.png)
-<!-- Add 2-3 screenshots (or a short GIF) in a screenshots/ folder -->
+<img width="1430" height="816" alt="Screenshot 2026-12-14 at 12 35 04 PM" src="https://github.com/user-attachments/assets/940b5949-7a36-4bfe-a624-fc2cf03394c4" />
+<img width="1437" height="746" alt="Screenshot 2026-12-14 at 12 36 07 PM" src="https://github.com/user-attachments/assets/405b2695-1edc-4aa8-857c-903df6281f0e" />
+<img width="1434" height="807" alt="Screenshot 2026-12-14 at 12 35 48 PM" src="https://github.com/user-attachments/assets/c1247282-b49b-4e5f-8136-6c7e248b8546" />
+<img width="1413" height="781" alt="Screenshot 2026-12-14 at 12 35 36 PM" src="https://github.com/user-attachments/assets/8a8594c2-808c-4dca-90d1-928ca8d4f25f" />
+<img width="1087" height="802" alt="Screenshot 2026-12-14 at 12 35 22 PM" src="https://github.com/user-attachments/assets/3ad37c26-eb1a-4934-baec-fefc80971d54" />
+
 
 ## Problem Statement
 Most people have no idea how much their everyday choices (commuting, flying, diet, shopping, waste) contribute to their carbon footprint, or which change would matter most. This project predicts an individual's monthly emissions from lifestyle inputs and lets users test "what-if" changes to see the effect instantly.
